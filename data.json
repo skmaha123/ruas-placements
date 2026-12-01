@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T11:51:10.198Z",
+  "updated": "2026-12-01T11:54:44.638Z",
   "stats": {
     "companies": "20",
     "offers": "54",
@@ -25,21 +25,21 @@
   "companies": [
     {
       "id": "cookkjjlb",
-      "name": "Infosys",
+      "name": "Ecolab",
       "role": "",
       "type": "Full-time",
-      "ctc": "",
+      "ctc": "9 LPA",
       "location": "",
       "branches": [],
       "eligibility": "",
       "batch": "",
       "status": "Upcoming",
-      "regDeadline": "2026-12-05",
+      "regDeadline": "2026-11-26",
       "regLink": "",
-      "oaDate": "2026-12-12",
-      "interviewDate": "",
+      "oaDate": "2026-12-09",
+      "interviewDate": "2026-12-04",
       "mode": "",
-      "notes": ""
+      "notes": "The shortlisted students will be shared shortly"
     },
     {
       "id": "cu88cpzyl",
@@ -55,16 +55,16 @@
       "regDeadline": "2026-11-30",
       "regLink": "",
       "oaDate": "2026-11-28",
-      "interviewDate": "",
+      "interviewDate": "2026-11-30",
       "mode": "",
-      "notes": ""
+      "notes": "Drive Completed awaiting student shortlisting for Final Round"
     },
     {
       "id": "cek3z0vgb",
-      "name": "Ecolab",
+      "name": "Fiery Digital Imaging India Private Limited",
       "role": "Software Engineer",
-      "type": "Internship + Full-time",
-      "ctc": "9 LPA",
+      "type": "Internship",
+      "ctc": "40000",
       "location": "Bangalore",
       "branches": [
         "CSE and Allied Branches"
@@ -72,12 +72,12 @@
       "eligibility": "CGPA>7.0 with no active backlog",
       "batch": "2027",
       "status": "Registration Closed",
-      "regDeadline": "",
+      "regDeadline": "2026-11-26",
       "regLink": "",
-      "oaDate": "",
-      "interviewDate": "2026-12-04",
-      "mode": "On campus",
-      "notes": ""
+      "oaDate": "2026-11-30",
+      "interviewDate": "2026-12-10",
+      "mode": "Need to go to their Campus for Drive",
+      "notes": "Student list will be shared shortly"
     }
   ]
 }
