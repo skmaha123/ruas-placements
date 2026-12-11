@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T15:17:57.568Z",
+  "updated": "2026-12-11T16:13:38.174Z",
   "stats": {
     "companies": "20",
     "offers": "54",
@@ -30,7 +30,9 @@
       "type": "Full-time",
       "ctc": "9 LPA",
       "location": "",
-      "branches": [],
+      "branches": [
+        "B.Tech CSE & Allied Branches"
+      ],
       "eligibility": "",
       "batch": "",
       "status": "Results Announced",
@@ -46,9 +48,11 @@
       "name": "Sasken",
       "role": "",
       "type": "Full-time",
-      "ctc": "10 LP",
+      "ctc": "10 LPA",
       "location": "",
-      "branches": [],
+      "branches": [
+        "CSE and Allied Branches"
+      ],
       "eligibility": "",
       "batch": "",
       "status": "In Progress",
@@ -106,7 +110,9 @@
       "type": "Full-time",
       "ctc": "30,000 Stipend PPO 6 LPA",
       "location": "",
-      "branches": [],
+      "branches": [
+        "B.Tech/M.Tech CSE & Allied Branches"
+      ],
       "eligibility": "",
       "batch": "",
       "status": "Completed",
@@ -116,6 +122,324 @@
       "interviewDate": "2026-10-13",
       "mode": "On Campus",
       "notes": "07 Students selected and offer letters released"
+    },
+    {
+      "id": "cixptjbre",
+      "name": "KnowBe4",
+      "role": "Software Engineer",
+      "type": "Internship + Full-time",
+      "ctc": "50,000 Stipend 7.5 LPA",
+      "location": "Bengaluru",
+      "branches": [
+        "B.Tech/M.Tech CSE & Allied Branches"
+      ],
+      "eligibility": "",
+      "batch": "",
+      "status": "Completed",
+      "regDeadline": "",
+      "regLink": "",
+      "oaDate": "",
+      "interviewDate": "2026-09-10",
+      "mode": "Virtual",
+      "notes": "6 Students went to final round\nFinal Selections zero."
+    },
+    {
+      "id": "cnknmb27s",
+      "name": "LG Soft",
+      "role": "Software Developer",
+      "type": "Full-time",
+      "ctc": "7.5 LPA",
+      "location": "Bengaluru",
+      "branches": [
+        "B.Tech CSE & Allied Branches"
+      ],
+      "eligibility": "",
+      "batch": "",
+      "status": "Completed",
+      "regDeadline": "",
+      "regLink": "",
+      "oaDate": "",
+      "interviewDate": "2026-11-02",
+      "mode": "At LG Campus",
+      "notes": "64 students participated \nZero selections"
+    },
+    {
+      "id": "cezda3v4s",
+      "name": "IBM",
+      "role": "Associate System Engineer",
+      "type": "Full-time",
+      "ctc": "4.5 LPA and Bonus 25000",
+      "location": "Bengaluru",
+      "branches": [
+        "B.Tech/M.Tech CSE & Allied Branches"
+      ],
+      "eligibility": "Typically 65% or 6.5 CGPA from 10th through graduation. No active backlogs.",
+      "batch": "",
+      "status": "Results Announced",
+      "regDeadline": "",
+      "regLink": "",
+      "oaDate": "",
+      "interviewDate": "2026-10-30",
+      "mode": "",
+      "notes": "06 students selected \nPlacement Coordinators Dr B S Praveen Kumar & Mrs.Shaista Tarannum"
+    },
+    {
+      "id": "cs50p1h1s",
+      "name": "TAP Academy",
+      "role": "Software Developer",
+      "type": "Internship + Full-time",
+      "ctc": "4 to 5 LPA",
+      "location": "Bengaluru",
+      "branches": [],
+      "eligibility": "All Branches",
+      "batch": "",
+      "status": "Completed",
+      "regDeadline": "",
+      "regLink": "",
+      "oaDate": "",
+      "interviewDate": "2026-11-09",
+      "mode": "On Campus",
+      "notes": "15 students selected and to start their internship"
+    },
+    {
+      "id": "cvs7zjpdh",
+      "name": "Karle Infrastructure",
+      "role": "Planning and Control Engineer",
+      "type": "Internship + Full-time",
+      "ctc": "20000 Stipend PPO 5.5 LPA",
+      "location": "",
+      "branches": [
+        "M.Tech Construction and Management"
+      ],
+      "eligibility": "CGPA> 6 and No active Backlogs",
+      "batch": "",
+      "status": "Completed",
+      "regDeadline": "",
+      "regLink": "",
+      "oaDate": "",
+      "interviewDate": "2026-11-21",
+      "mode": "At Karle Campus",
+      "notes": "01 student selected and he has reported"
+    },
+    {
+      "id": "cfwon98hf",
+      "name": "SEW",
+      "role": "GET",
+      "type": "Full-time",
+      "ctc": "4.75 LPA",
+      "location": "Bengaluru",
+      "branches": [
+        "BE/B.Tech – Electrical & Electronics (EE) / Electronics / Mechanical"
+      ],
+      "eligibility": "",
+      "batch": "",
+      "status": "Results Announced",
+      "regDeadline": "",
+      "regLink": "",
+      "oaDate": "",
+      "interviewDate": "2026-11-27",
+      "mode": "",
+      "notes": "8 students went to final round and zero selects"
+    },
+    {
+      "id": "cjwa4acgm",
+      "name": "Siemens",
+      "role": "Design Engineer",
+      "type": "Full-time",
+      "ctc": "Stipend 50000 CTC 9 LPA",
+      "location": "",
+      "branches": [
+        "BDes and MDes"
+      ],
+      "eligibility": "Minimum 70% or CGPA 7.0 from 10th Grade to current educational qualification No active backlogs",
+      "batch": "",
+      "status": "Results Announced",
+      "regDeadline": "",
+      "regLink": "",
+      "oaDate": "",
+      "interviewDate": "",
+      "mode": "",
+      "notes": "Zero Selects"
+    },
+    {
+      "id": "cwrc2iie3",
+      "name": "Linde Core branches",
+      "role": "GET",
+      "type": "Full-time",
+      "ctc": "4.8 LPA",
+      "location": "Bengaluru",
+      "branches": [
+        "B.Tech Electrical"
+      ],
+      "eligibility": "CGPA>6 No Backlogs",
+      "batch": "",
+      "status": "In Progress",
+      "regDeadline": "",
+      "regLink": "",
+      "oaDate": "",
+      "interviewDate": "2026-12-18",
+      "mode": "",
+      "notes": "05 Students shortlisted for final interview and 18/12/2026 will be the final interview"
+    },
+    {
+      "id": "cn3whvqf7",
+      "name": "Kennametal",
+      "role": "GET",
+      "type": "Full-time",
+      "ctc": "5.84 LPA",
+      "location": "Bengaluru",
+      "branches": [
+        "B.Tech Mechanical"
+      ],
+      "eligibility": "75% throughout with no backlogs",
+      "batch": "",
+      "status": "In Progress",
+      "regDeadline": "",
+      "regLink": "",
+      "oaDate": "",
+      "interviewDate": "2026-12-08",
+      "mode": "Virtual",
+      "notes": "09 students have taken the 1st round awaiting resullts"
+    },
+    {
+      "id": "cyufhnu4t",
+      "name": "Sattva Group",
+      "role": "GET",
+      "type": "Full-time",
+      "ctc": "3.6 LPA",
+      "location": "Bengaluru",
+      "branches": [
+        "B.Tech Mechanical & EEE"
+      ],
+      "eligibility": "No active backlogs",
+      "batch": "",
+      "status": "In Progress",
+      "regDeadline": "",
+      "regLink": "",
+      "oaDate": "",
+      "interviewDate": "2026-12-11",
+      "mode": "At Sattva Campus",
+      "notes": "27 students participated and 11 Students reached final round awaiting results"
+    },
+    {
+      "id": "c286j5xmx",
+      "name": "Hitachi Energy",
+      "role": "Management Trainee",
+      "type": "Full-time",
+      "ctc": "6.15 LPA",
+      "location": "Bengaluru",
+      "branches": [
+        "B.Tech EEE"
+      ],
+      "eligibility": "A min of 60% or equivalent CGPA in 10th, 12th & Graduation",
+      "batch": "",
+      "status": "In Progress",
+      "regDeadline": "",
+      "regLink": "",
+      "oaDate": "",
+      "interviewDate": "2026-12-09",
+      "mode": "Virtual",
+      "notes": "17 Students have completed 1st Round (Technical) awaiting the updates.\nNext Round on 14-12-2026"
+    },
+    {
+      "id": "cyqeabr9e",
+      "name": "Vyshnavi Information Technologies (India) Pvt. Ltd.  (VIT)",
+      "role": "Software Developer",
+      "type": "Full-time",
+      "ctc": "4 LPA",
+      "location": "",
+      "branches": [
+        "B.Tech CSE & Allied Branches"
+      ],
+      "eligibility": "",
+      "batch": "",
+      "status": "Results Announced",
+      "regDeadline": "",
+      "regLink": "",
+      "oaDate": "",
+      "interviewDate": "2026-11-27",
+      "mode": "Pool Campus at Cambridge Institute of Technology NC",
+      "notes": "25 students appeared zero selections"
+    },
+    {
+      "id": "c5poumleq",
+      "name": "Streebo",
+      "role": "Software Developer",
+      "type": "Full-time",
+      "ctc": "6 LPA",
+      "location": "",
+      "branches": [
+        "B.Tech CSE & Allied Branches"
+      ],
+      "eligibility": "minimum of 70% throughout their academics",
+      "batch": "",
+      "status": "In Progress",
+      "regDeadline": "",
+      "regLink": "",
+      "oaDate": "",
+      "interviewDate": "2026-12-16",
+      "mode": "",
+      "notes": "Drive scheduled on 16-12-2026"
+    },
+    {
+      "id": "c6pk64gv3",
+      "name": "Zeb by Revature",
+      "role": "Software Engineer",
+      "type": "Full-time",
+      "ctc": "stipend 40000 CTC 25 LPA",
+      "location": "",
+      "branches": [
+        "B.Tech/M.Tech CSE & Allied Branches"
+      ],
+      "eligibility": "Minimum 60% throughout academics – 10th, 12th / Diploma, UG and PG (if applicable)",
+      "batch": "",
+      "status": "Upcoming",
+      "regDeadline": "",
+      "regLink": "",
+      "oaDate": "",
+      "interviewDate": "2026-12-21",
+      "mode": "",
+      "notes": "Awaiting drive dates"
+    },
+    {
+      "id": "ctugeat6r",
+      "name": "Altimetrik,Bengaluru",
+      "role": "Data & AI Engineer",
+      "type": "Full-time",
+      "ctc": "5.5 LPA",
+      "location": "Bengaluru",
+      "branches": [
+        "B.Tech CSE & Allied Branches"
+      ],
+      "eligibility": "",
+      "batch": "",
+      "status": "In Progress",
+      "regDeadline": "",
+      "regLink": "",
+      "oaDate": "",
+      "interviewDate": "2026-12-17",
+      "mode": "Virtual",
+      "notes": "Awaiting drive"
+    },
+    {
+      "id": "cgsdc82rr",
+      "name": "RedAnt Technologies",
+      "role": "GET",
+      "type": "Internship + Full-time",
+      "ctc": "6 LPA",
+      "location": "Bengaluru",
+      "branches": [
+        "B.Tech/M.Tech CSE & Allied Branches"
+      ],
+      "eligibility": "",
+      "batch": "",
+      "status": "Registration Open",
+      "regDeadline": "2026-12-15",
+      "regLink": "",
+      "oaDate": "",
+      "interviewDate": "",
+      "mode": "On Campus",
+      "notes": "They are open for 2027 and 2028 Batch Students.\nThe CTO and HR are visiting University on 15-12-2026 to discuss about the process"
     }
   ]
 }
