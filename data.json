@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T16:31:04.214Z",
+  "updated": "2026-12-11T16:42:37.898Z",
   "stats": {
     "companies": "20",
     "offers": "54",
@@ -480,6 +480,86 @@
       "interviewDate": "",
       "mode": "Virtual",
       "notes": "Expecting  the dates for Interview shortly"
+    },
+    {
+      "id": "cvmww5umi",
+      "name": "FabHeads",
+      "role": "GET",
+      "type": "Full-time",
+      "ctc": "25000 stipend CTC 5 LPA",
+      "location": "Bengaluru",
+      "branches": [
+        "B.tech Aerospace & Mechanical"
+      ],
+      "eligibility": "",
+      "batch": "",
+      "status": "Completed",
+      "regDeadline": "",
+      "regLink": "",
+      "oaDate": "",
+      "interviewDate": "2026-12-07",
+      "mode": "Virtual",
+      "notes": "02 Students got selected and will be reporting on 11/01/2027"
+    },
+    {
+      "id": "cpqk9svgq",
+      "name": "ITC Ltd",
+      "role": "GET",
+      "type": "Full-time",
+      "ctc": "5.2 LPA",
+      "location": "Bengaluru",
+      "branches": [
+        "B.Tech Mechanical"
+      ],
+      "eligibility": "",
+      "batch": "",
+      "status": "Registration Open",
+      "regDeadline": "",
+      "regLink": "",
+      "oaDate": "",
+      "interviewDate": "",
+      "mode": "Virtual",
+      "notes": "JD Received need dates for drive probably next week"
+    },
+    {
+      "id": "cr2krhqwl",
+      "name": "Q Spiders",
+      "role": "Software Developer",
+      "type": "Full-time",
+      "ctc": "4 LPA",
+      "location": "Bengaluru",
+      "branches": [
+        "All Branches"
+      ],
+      "eligibility": "",
+      "batch": "",
+      "status": "Registration Open",
+      "regDeadline": "",
+      "regLink": "",
+      "oaDate": "",
+      "interviewDate": "",
+      "mode": "On Campus",
+      "notes": "JD Received need to do Registrations"
+    },
+    {
+      "id": "cxvh9f7ju",
+      "name": "Chipspirit Technologies Pvt. Ltd.",
+      "role": "1. Full-Stack & Cloud Security Intern  2. Systems & Network Security Intern",
+      "type": "Internship + Full-time",
+      "ctc": "20000 stipend PPO 5 LPA",
+      "location": "Bengaluru",
+      "branches": [
+        "B.Tech CSE & Allied Branches"
+      ],
+      "eligibility": "",
+      "batch": "",
+      "status": "Registration Open",
+      "regDeadline": "",
+      "regLink": "",
+      "oaDate": "",
+      "interviewDate": "",
+      "mode": "",
+      "notes": "JD Received Open for Student Registration"
     }
   ]
 }
