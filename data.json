@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T16:13:38.174Z",
+  "updated": "2026-12-11T16:31:04.214Z",
   "stats": {
     "companies": "20",
     "offers": "54",
@@ -440,6 +440,46 @@
       "interviewDate": "",
       "mode": "On Campus",
       "notes": "They are open for 2027 and 2028 Batch Students.\nThe CTO and HR are visiting University on 15-12-2026 to discuss about the process"
+    },
+    {
+      "id": "cyb7iv5x1",
+      "name": "Rockwell Automation",
+      "role": "Software and Core Engineers",
+      "type": "Full-time",
+      "ctc": "6.5 LPA",
+      "location": "Bengaluru",
+      "branches": [
+        "All Branches"
+      ],
+      "eligibility": "CGPA>7 No Active Backlogs",
+      "batch": "",
+      "status": "Upcoming",
+      "regDeadline": "",
+      "regLink": "",
+      "oaDate": "",
+      "interviewDate": "",
+      "mode": "On Campus",
+      "notes": "JD will be shared in next week as per HR Mobile Communication"
+    },
+    {
+      "id": "cgmibe59y",
+      "name": "Spatial Flytech Solution Pvt. Ltd.Mysore",
+      "role": "UAV-Aerospace Engineer",
+      "type": "Full-time",
+      "ctc": "5 LPA",
+      "location": "",
+      "branches": [
+        "B.tech Aerospace & Mechanical"
+      ],
+      "eligibility": "",
+      "batch": "",
+      "status": "Registration Closed",
+      "regDeadline": "",
+      "regLink": "",
+      "oaDate": "",
+      "interviewDate": "",
+      "mode": "Virtual",
+      "notes": "Expecting  the dates for Interview shortly"
     }
   ]
 }
