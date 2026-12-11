@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T11:54:44.638Z",
+  "updated": "2026-12-11T15:17:57.568Z",
   "stats": {
     "companies": "20",
     "offers": "54",
@@ -9,9 +9,9 @@
   "announcements": [
     {
       "id": "a1",
-      "date": "2026-11-21",
-      "title": "Welcome to the RUAS placement portal (sample)",
-      "body": "This is sample content. Log in as admin to replace it with real announcements and drives.",
+      "date": "2026-12-12",
+      "title": "Welcome to the RUAS placement portal",
+      "body": "List of Drives completed, Ongoing and Upcoming",
       "pinned": true
     },
     {
@@ -33,13 +33,13 @@
       "branches": [],
       "eligibility": "",
       "batch": "",
-      "status": "Upcoming",
+      "status": "Results Announced",
       "regDeadline": "2026-11-26",
       "regLink": "",
       "oaDate": "2026-12-09",
       "interviewDate": "2026-12-04",
       "mode": "",
-      "notes": "The shortlisted students will be shared shortly"
+      "notes": "3 students selected and expecting the release offer letter shortly"
     },
     {
       "id": "cu88cpzyl",
@@ -51,13 +51,13 @@
       "branches": [],
       "eligibility": "",
       "batch": "",
-      "status": "Upcoming",
+      "status": "In Progress",
       "regDeadline": "2026-11-30",
       "regLink": "",
       "oaDate": "2026-11-28",
       "interviewDate": "2026-11-30",
       "mode": "",
-      "notes": "Drive Completed awaiting student shortlisting for Final Round"
+      "notes": "On Campus completed 2 rounds coding and GD.\n10 students have been shortlisted for final round, shortly they will be called for final interview at Sasken Office"
     },
     {
       "id": "cek3z0vgb",
@@ -71,13 +71,51 @@
       ],
       "eligibility": "CGPA>7.0 with no active backlog",
       "batch": "2027",
-      "status": "Registration Closed",
+      "status": "Results Announced",
       "regDeadline": "2026-11-26",
       "regLink": "",
       "oaDate": "2026-11-30",
       "interviewDate": "2026-12-10",
       "mode": "Need to go to their Campus for Drive",
-      "notes": "Student list will be shared shortly"
+      "notes": "7 students were selected"
+    },
+    {
+      "id": "cu2kq4c74",
+      "name": "Nokia",
+      "role": "Software Developer",
+      "type": "Internship + Full-time",
+      "ctc": "14 LPA",
+      "location": "Bengaluru",
+      "branches": [
+        "CSE and Allied Branches"
+      ],
+      "eligibility": "",
+      "batch": "",
+      "status": "Completed",
+      "regDeadline": "",
+      "regLink": "",
+      "oaDate": "",
+      "interviewDate": "2026-06-14",
+      "mode": "Virtual",
+      "notes": "1 student selected and offer released"
+    },
+    {
+      "id": "cxak0ysvk",
+      "name": "Broadridge",
+      "role": "Scripting Developer Role",
+      "type": "Full-time",
+      "ctc": "30,000 Stipend PPO 6 LPA",
+      "location": "",
+      "branches": [],
+      "eligibility": "",
+      "batch": "",
+      "status": "Completed",
+      "regDeadline": "",
+      "regLink": "",
+      "oaDate": "",
+      "interviewDate": "2026-10-13",
+      "mode": "On Campus",
+      "notes": "07 Students selected and offer letters released"
     }
   ]
 }
