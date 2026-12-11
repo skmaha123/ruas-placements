@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T16:42:37.898Z",
+  "updated": "2026-12-11T16:44:13.693Z",
   "stats": {
     "companies": "20",
     "offers": "54",
@@ -17,7 +17,7 @@
     {
       "id": "ayoa2j0zg",
       "title": "Placement Drive in Progress",
-      "date": "2026-11-21",
+      "date": "2026-12-12",
       "body": "",
       "pinned": false
     }
@@ -560,6 +560,26 @@
       "interviewDate": "",
       "mode": "",
       "notes": "JD Received Open for Student Registration"
+    },
+    {
+      "id": "cjz2rle9o",
+      "name": "Afford Medicals",
+      "role": "Software Developer",
+      "type": "Full-time",
+      "ctc": "10 LPA",
+      "location": "",
+      "branches": [
+        "B.Tech CSE & Allied Branches"
+      ],
+      "eligibility": "",
+      "batch": "",
+      "status": "Registration Open",
+      "regDeadline": "",
+      "regLink": "",
+      "oaDate": "",
+      "interviewDate": "",
+      "mode": "Virtual",
+      "notes": "JD Received Open for registrations"
     }
   ]
 }
